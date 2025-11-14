@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeBlade</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="manifest" href="/images/site.webmanifest">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="header" id="header">
+    <div class="container">
+      <a href="/" class="logo"><img src="images/logo-full.svg" alt=""></a>
+
+      <nav class="nav" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#numbers" class="nav__link">ЦИФРЫ</a></li>
+          <li><a href="#deals" class="nav__link">СДЕЛКИ ОНЛАЙН</a></li>
+          <li><a href="#about" class="nav__link">О КОМПАНИИ</a></li>
+          <li><a href="#tariffs" class="nav__link">ТАРИФЫ</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+
+        <div class="nav__auth">
+          <button class="btn btn--login">ВХОД</button>
+          <button class="btn btn--register">РЕГИСТРАЦИЯ</button>
+        </div>
+      </nav>
+
+      <button class="burger-btn" id="burger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <h1>моментально Копируй сделки профи трейдеров</h1>
+            <p>Начни копировать сделки с успешной командой профессиональных трейдеров в автоматическом режиме.</p>
+            <form action="#" class="hero__form">
+              <input type="text" class="hero__input" placeholder="ВАШ E-MAIL">
+              <button class="hero__btn">НАЧАТЬ</button>
+            </form>
+            <span class="hero__subtext">5 дней бесплатного пользования</span>
+          </div>
+
+          <div class="hero__image">
+            <img src="images/hero-image.jpg" alt="Hero Image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="numbers">
+      <div class="container">
+        <div class="stats__line">
+          <h2 class="section__title">ЦИФРЫ</h2>
+          <p>Сентябрь 2022</p>
+        </div>
+
+        <div class="stats__grid">
+          <div class="stats__card">
+            <div class="stats__card-label">ТОРГОВОЙ ПРИБЫЛИ</div>
+            <div class="stats__card-value">2756%</div>
+          </div>
+          <div class="stats__card">
+            <div class="stats__card-label">ФЬЮЧЕРСНЫХ И СПОТОВЫХ СДЕЛОК</div>
+            <div class="stats__card-value">67</div>
+          </div>
+          <div class="stats__card">
+            <div class="stats__card-label">ПРИБЫЛЬ ПОДПИСЧИКОВ</div>
+            <div class="stats__card-value">375000</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" id="deals">
+      <div class="container">
+        <div class="ticker__header">
+          <h2 class="section-title">ПРОШЕДШИЕ СДЕЛКИ</h2>
+          <span class="ticker__status">• Онлайн</span>
+        </div>
+
+        <div class="ticker__wrapper">
+          <div class="ticker__track">
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>NEAR/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>58.6206%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 4</span>
+                  <span>Дата входа 06.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>BTC/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>12.3456%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 2</span>
+                  <span>Дата входа 05.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>ETH/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>34.5678%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 3</span>
+                  <span>Дата входа 06.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>NEAR/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>58.6206%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 4</span>
+                  <span>Дата входа 06.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>BTC/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>12.3456%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 2</span>
+                  <span>Дата входа 05.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>SOL/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>8.1234%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 1</span>
+                  <span>Дата входа 06.10.2022</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ticker__item">
+              <div class="ticker__item-content">
+                <div class="ticker__item-header">
+                  <h4>ADA/USDT</h4>
+                  <p><b>SPOT</b> • 1 мин. назад</p>
+                </div>
+
+                <div class="ticker__item-body">
+                  <span>ПРИБЫЛЬ</span>
+                  <h2>14.5678%↑</h2>
+                </div>
+
+                <div class="ticker__item-footer">
+                  <span>Цель 2</span>
+                  <span>Дата входа 06.10.2022</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__content">
+          <div class="about__text">
+            <h2 class="section-title">О КОМПАНИИ</h2>
+
+            <p>Мы опытная команда, для которой трейдинг – профессия. TradeBlade является авторизованным официальным
+              брокером биржи Binance.</p>
+
+            <br>
+
+            <p>Он представляет пользователям множество преимуществ, таких как более високая скорость синхронизации API и
+              возможность создать учетную запись Binance через платформу TradeBlade всего в 1 клик.</p>
+          </div>
+
+          <div class="about__cta-box">
+            <p>Попробуйте сейчас и получите
+              5 дней бесплатного пользования</p>
+
+            <form action="#" class="about__form">
+              <input type="text" class="about" placeholder="ВАШ E-MAIL">
+              <button class="about__btn">ПОПРОБОВАТЬ</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tariffs" id="tariffs">
+      <div class="container">
+        <h2 class="section-title">ТАРИФЫ</h2>
+
+        <div class="tariffs__toggle-wrapper">
+          <button class="tariffs__toggle-btn active" data-type="spot">СПОТ</button>
+          <button class="tariffs__toggle-btn" data-type="futures">ФЬЮЧЕРС</button>
+        </div>
+
+        <div class="tariffs__grid">
+          <div class="tariff-card">
+            <h3 class="tariff-card__name">STANDART</h3>
+
+            <ul class="tariff-card__features">
+              <li>
+                &#10003; Ручной трейдинг
+              </li>
+              <li>
+                &#10003; Автоматическое или полуавтоматическое копирование сделок
+              </li>
+              <li>
+                &#10003; Личный кабинет со статистикой
+              </li>
+              <li>
+                &#10003; Среднесрочные сделки с уровнями набора портфеля
+              </li>
+            </ul>
+
+            <div class="tariff-card__price-wrapper">
+              <div class="tariff-discount">
+                <div class="tariff-card__price-wrapper">
+                  <div class="tariff-card__price" data-spot-3="$89" data-spot-6="$168" data-spot-9="$234"
+                    data-spot-12="$289" data-futures-3="$129" data-futures-6="$248" data-futures-9="$334"
+                    data-futures-12="$419">
+                    $234
+                  </div>
+                  <span class="tariff-card__discount">-35%</span>
+                </div>
+              </div>
+
+              <div class="dropdown" data-card-id="standart">
+                <button class="dropdown-toggle" data-selected-months="12">
+                  <span>12 месяцев</span>
+                  <svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1.5L5 5.5L9 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="dropdown-menu">
+                  <div class="dropdown-menu__item" data-months="3">3 месяца</div>
+                  <div class="dropdown-menu__item" data-months="6">6 месяцев</div>
+                  <div class="dropdown-menu__item" data-months="9">9 месяцев</div>
+                  <div class="dropdown-menu__item" data-months="12">12 месяцев</div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn--try">
+              ПОПРОБОВАТЬ
+              <span>5 дней бесплатно</span>
+            </button>
+          </div>
+
+          <div class="tariff-card tariff-card--vip">
+            <h3 class="tariff-card__name">VIP</h3>
+
+            <ul class="tariff-card__features">
+              <li>
+                &#10003; Ручной трейдинг
+              </li>
+              <li>
+                &#10003; Автоматическое или полуавтоматическое копирование сделок
+              </li>
+              <li>
+                &#10003; Личный кабинет со статистикой
+              </li>
+              <li>
+                &#10003; Краткосрочные, среднесрочные и инвест сделки
+              </li>
+              <li>
+                &#10003; Доступ в Vip чат с командой
+              </li>
+              <li>
+                &#10003; Наш авторский курс по трейдингу
+              </li>
+            </ul>
+
+            <div class="tariff-card__price-wrapper">
+              <div class="tariff-discount">
+                <div class="tariff-card__price-wrapper">
+                  <div class="tariff-card__price" data-spot-3="$179" data-spot-6="$339" data-spot-9="$479"
+                    data-spot-12="$585" data-futures-3="$229" data-futures-6="$439" data-futures-9="$619"
+                    data-futures-12="$759">
+                    $585
+                  </div>
+                  <span class="tariff-card__discount">-35%</span>
+                </div>
+              </div>
+
+              <div class="dropdown" data-card-id="vip">
+                <button class="dropdown-toggle" data-selected-months="12">
+                  <span>12 месяцев</span>
+                  <svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1.5L5 5.5L9 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <div class="dropdown-menu">
+                  <div class="dropdown-menu__item" data-months="3">3 месяца</div>
+                  <div class="dropdown-menu__item" data-months="6">6 месяцев</div>
+                  <div class="dropdown-menu__item" data-months="9">9 месяцев</div>
+                  <div class="dropdown-menu__item" data-months="12">12 месяцев</div>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn--try">
+              ПОПРОБОВАТЬ
+              <span>5 дней бесплатно</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+
+        <div class="faq__list">
+          <div class="faq__item">
+            <div class="faq__header">
+              <h3>Что такое TradeBlade</h3>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 10H19M10 1L10 19" stroke="#34B1E7" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="faq__content">
+              <p>Мы опытная команда, для которой трейдинг – профессия. TradeBlade является авторизованным официальным
+                брокером биржи Binance.</p>
+              <p>Он представляет пользователям множество преимуществ, таких как более високая скорость синхронизации API
+                и возможность создать учетную запись Binance через платформу TradeBlade всего в 1 клик.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <div class="faq__header">
+              <h3>Что TradeBlade предлагает инвесторам</h3>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 10H19M10 1L10 19" stroke="#34B1E7" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="faq__content">
+              <p>TradeBlade предлагает инвесторам многочисленные возможности.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <div class="faq__header">
+              <h3>Должен ли я перевести свои средства на TradeBlade</h3>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 10H19M10 1L10 19" stroke="#34B1E7" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="faq__content">
+              <p>Да, вы можете перевести свои средства на TradeBlade.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container">
+        <p>Начните прямо сейчас с бесплатным
+          5–и дневным пробным периодом!</p>
+        <form action="#" class="final__form">
+          <input type="text" class="final" placeholder="ВАШ E-MAIL">
+          <button class="final__btn">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__nav">
+        <p>Быстрая навигация</p>
+
+        <ul class="footer__nav-list">
+          <li><a href="#numbers" class="footer__nav-link">ЦИФРЫ</a></li>
+          <li><a href="#deals" class="footer__nav-link">СДЕЛКИ ОНЛАЙН</a></li>
+          <li><a href="#about" class="footer__nav-link">О КОМПАНИИ</a></li>
+          <li><a href="#tariffs" class="footer__nav-link">ТАРИФЫ</a></li>
+          <li><a href="#faq" class="footer__nav-link">FAQ</a></li>
+      </div>
+
+      <div class="footer__copy">
+        <a href="/"><img src="images/logo-full.svg" alt=""></a>
+        <p>&copy; 2025 TradeBlade. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
